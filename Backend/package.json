@@ -1,0 +1,27 @@
+{
+  "name": "PolyTech_ERP",
+  "version": "1.0.0",
+  "description": "This project is a commercial SaaS-based ERP platform designed specifically for Polytechnic Institutes in Bangladesh. Multiple institutes will be able to register and manage their academic and administrative activities independently through a centralized platform.",
+  "keywords": [
+    "polytech",
+    "erp",
+    "managment"
+  ],
+  "homepage": "https://github.com/mdnaimhasanofficial-glitch/Polytech-ERP-SaaS#readme",
+  "bugs": {
+    "url": "https://github.com/mdnaimhasanofficial-glitch/Polytech-ERP-SaaS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdnaimhasanofficial-glitch/Polytech-ERP-SaaS.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Naim Hasan",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js",
+    "start": "nodemon server.js",
+    "dev": "node server.js"
+  }
+}
